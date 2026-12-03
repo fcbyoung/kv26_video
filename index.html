@@ -30,9 +30,68 @@
             color: #8b949e;
             font-size: 16px;
             font-weight: 400;
-            margin-bottom: 30px;
+            margin-bottom: 20px;
             border-bottom: 1px solid #30363d;
             padding-bottom: 16px;
+        }
+        .stats {
+            font-size: 14px;
+            color: #8b949e;
+        }
+        .toolbar {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+        }
+        .search-wrap {
+            position: relative;
+            flex: 1 1 320px;
+            max-width: 480px;
+        }
+        .search-wrap .icon {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #8b949e;
+            font-size: 15px;
+            pointer-events: none;
+        }
+        #search {
+            width: 100%;
+            padding: 10px 36px;
+            background: #0d1117;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            color: #e6edf3;
+            font-size: 14px;
+            outline: none;
+            transition: border-color .2s;
+        }
+        #search:focus { border-color: #58a6ff; }
+        #search::placeholder { color: #6e7681; }
+        #search::-webkit-search-cancel-button { display: none; }
+        .clear-btn {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #8b949e;
+            cursor: pointer;
+            font-size: 16px;
+            line-height: 1;
+            padding: 4px 6px;
+            display: none;
+        }
+        .clear-btn:hover { color: #e6edf3; }
+        .result-info {
+            font-size: 13px;
+            color: #8b949e;
+            margin-bottom: 14px;
         }
         .video-grid {
             display: grid;
@@ -46,9 +105,7 @@
             overflow: hidden;
             transition: border-color 0.2s;
         }
-        .video-card:hover {
-            border-color: #58a6ff;
-        }
+        .video-card:hover { border-color: #58a6ff; }
         .video-card video {
             width: 100%;
             height: auto;
@@ -56,134 +113,456 @@
             background: #000;
             display: block;
         }
-        .video-info {
-            padding: 12px 16px 14px;
+        .video-info { padding: 12px 16px 14px; }
+        .title-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
         }
         .video-info .title {
             font-size: 15px;
             font-weight: 500;
             margin-bottom: 4px;
+            color: #e6edf3;
+            text-decoration: none;
+            cursor: pointer;
+            flex: 1;
             display: -webkit-box;
             -webkit-line-clamp: 2;
             -webkit-box-orient: vertical;
             overflow: hidden;
         }
-        .video-info .meta {
+        .video-info .title:hover { color: #58a6ff; }
+        .song {
             font-size: 13px;
-            color: #8b949e;
+            color: #d2a8ff;
+            margin-bottom: 6px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
         }
-        .loading {
+        .video-info .meta { font-size: 13px; color: #8b949e; }
+        .link-btn {
+            background: none;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            color: #8b949e;
+            cursor: pointer;
+            font-size: 13px;
+            padding: 3px 7px;
+            flex-shrink: 0;
+        }
+        .link-btn:hover { color: #58a6ff; border-color: #58a6ff; }
+        .loading, .error, .empty {
             text-align: center;
             padding: 60px 20px;
             color: #8b949e;
         }
-        .error {
-            text-align: center;
-            padding: 60px 20px;
-            color: #f85149;
-        }
-        .stats {
+        .error { color: #f85149; }
+        /* 单期视图 */
+        .back-btn, .nav-btn, .copy-btn {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            color: #e6edf3;
+            cursor: pointer;
             font-size: 14px;
-            color: #8b949e;
-            margin-left: 12px;
+            padding: 8px 14px;
+            transition: border-color .2s, color .2s;
         }
+        .back-btn:hover, .nav-btn:hover, .copy-btn:hover {
+            border-color: #58a6ff;
+            color: #58a6ff;
+        }
+        .back-btn { margin-bottom: 18px; }
+        .detail-card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            overflow: hidden;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .detail-card > video {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #000;
+            display: block;
+        }
+        .detail-info { padding: 20px 24px 24px; }
+        .detail-title { font-size: 22px; font-weight: 600; margin-bottom: 8px; }
+        .detail-song { font-size: 15px; color: #d2a8ff; margin-bottom: 8px; }
+        .detail-meta { font-size: 13px; color: #8b949e; margin-bottom: 18px; }
+        .detail-actions { margin-bottom: 20px; }
+        .detail-nav {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            border-top: 1px solid #30363d;
+            padding-top: 18px;
+        }
+        .detail-nav .nav-btn:disabled {
+            opacity: .35;
+            cursor: default;
+        }
+        .toast {
+            position: fixed;
+            left: 50%;
+            bottom: 32px;
+            transform: translate(-50%, 20px);
+            background: #238636;
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-size: 14px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity .2s, transform .2s;
+            z-index: 100;
+        }
+        .toast.show { opacity: 1; transform: translate(-50%, 0); }
         @media (max-width: 600px) {
-            .video-grid {
-                grid-template-columns: 1fr;
-            }
-            h1 {
-                font-size: 22px;
-                flex-wrap: wrap;
-            }
+            body { padding: 14px; }
+            .video-grid { grid-template-columns: 1fr; }
+            h1 { font-size: 22px; flex-wrap: wrap; }
+            .subtitle { font-size: 14px; }
+            .detail-info { padding: 16px; }
+            .detail-title { font-size: 18px; }
+            .detail-nav .nav-btn { font-size: 12px; padding: 7px 10px; }
         }
     </style>
 </head>
 <body>
 
     <h1>
-	🎬 冰上电台
+        🎬 冰上电台
         <span class="stats" id="videoCount"></span>
     </h1>
     <div class="subtitle">当瓦利耶娃的花滑遇上风格迥异的音乐 · 点击播放即可观看</div>
 
-    <div id="app">
-        <div class="loading">⏳ 正在加载视频列表...</div>
+    <div class="toolbar" id="toolbar">
+        <div class="search-wrap">
+            <span class="icon">🔍</span>
+            <input id="search" type="search" placeholder="搜索歌名 / 歌手 / 标题（空格分隔多个关键词）" autocomplete="off">
+            <button class="clear-btn" id="clearSearch" title="清空搜索">✕</button>
+        </div>
     </div>
 
+    <main id="app">
+        <div class="loading">⏳ 正在加载视频列表...</div>
+    </main>
+
     <script>
-        // 这里就是你上传到 R2 的 videos.json 的地址
-        // 注意：videos.json 必须和 index.html 放在同一个 GitHub 仓库根目录
         const JSON_URL = './videos.json';
+        const app = document.getElementById('app');
+        const toolbar = document.getElementById('toolbar');
+        const searchInput = document.getElementById('search');
+        const clearBtn = document.getElementById('clearSearch');
+        const countEl = document.getElementById('videoCount');
+
+        let videos = [];
+        let query = '';
+        let lazyObserver = null;
+        let toastTimer = null;
+
+        function currentId() {
+            return new URLSearchParams(location.search).get('v');
+        }
+
+        function esc(s) {
+            return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[c]));
+        }
+
+        function makeVideo(v, lazy) {
+            const video = document.createElement('video');
+            video.controls = true;
+            video.playsInline = true;
+            video.preload = 'none';
+            if (lazy) {
+                video.dataset.src = v.video_url;
+            } else {
+                video.src = v.video_url;
+                video.preload = 'metadata';
+            }
+            video.textContent = '您的浏览器不支持视频播放。';
+            return video;
+        }
+
+        function setupLazy(root) {
+            if (lazyObserver) lazyObserver.disconnect();
+            if (!('IntersectionObserver' in window)) {
+                root.querySelectorAll('video[data-src]').forEach(v => {
+                    v.preload = 'metadata';
+                    v.src = v.dataset.src;
+                    delete v.dataset.src;
+                });
+                return;
+            }
+            lazyObserver = new IntersectionObserver((entries) => {
+                entries.forEach(e => {
+                    if (!e.isIntersecting) return;
+                    const v = e.target;
+                    if (v.dataset.src) {
+                        v.preload = 'metadata';
+                        v.src = v.dataset.src;
+                        delete v.dataset.src;
+                    }
+                    lazyObserver.unobserve(v);
+                });
+            }, { rootMargin: '400px 0px' });
+            root.querySelectorAll('video[data-src]').forEach(v => lazyObserver.observe(v));
+        }
+
+        function setUrl(id) {
+            const url = new URL(location.href);
+            if (id) url.searchParams.set('v', id);
+            else url.searchParams.delete('v');
+            history.pushState({}, '', url.pathname + url.search);
+        }
+
+        function showDetail(id) {
+            setUrl(id);
+            render();
+            window.scrollTo(0, 0);
+        }
+
+        function showList() {
+            setUrl(null);
+            render();
+        }
+
+        function copyText(text) {
+            if (navigator.clipboard && window.isSecureContext) {
+                return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+            }
+            return Promise.resolve(fallbackCopy(text));
+        }
+
+        function fallbackCopy(text) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            let ok = false;
+            try { ok = document.execCommand('copy'); } catch (e) {}
+            ta.remove();
+            return ok;
+        }
+
+        function toast(msg) {
+            let t = document.getElementById('toast');
+            if (!t) {
+                t = document.createElement('div');
+                t.id = 'toast';
+                t.className = 'toast';
+                document.body.appendChild(t);
+            }
+            t.textContent = msg;
+            t.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => t.classList.remove('show'), 1800);
+        }
+
+        function copyLink(v) {
+            const link = location.origin + location.pathname + '?v=' + encodeURIComponent(v.id);
+            copyText(link).then(ok => toast(ok ? '已复制本期链接' : '复制失败，请手动复制地址栏链接'));
+        }
+
+        function renderDetail(id) {
+            const index = videos.findIndex(v => String(v.id) === String(id));
+            toolbar.style.display = 'none';
+            if (index === -1) {
+                app.innerHTML = `<div class="error">😅 没有找到编号为 ${esc(id)} 的视频<br><br><button class="back-btn" id="backBtn">← 返回列表</button></div>`;
+                document.getElementById('backBtn').addEventListener('click', showList);
+                return;
+            }
+            const v = videos[index];
+            const prev = videos[index - 1];
+            const next = videos[index + 1];
+            countEl.textContent = `（第 ${v.id} 期 / 共 ${videos.length} 期）`;
+
+            const wrap = document.createElement('div');
+            wrap.className = 'detail';
+
+            const back = document.createElement('button');
+            back.className = 'back-btn';
+            back.textContent = '← 返回列表';
+            back.addEventListener('click', showList);
+            wrap.appendChild(back);
+
+            const card = document.createElement('div');
+            card.className = 'detail-card';
+            card.appendChild(makeVideo(v, false));
+
+            const info = document.createElement('div');
+            info.className = 'detail-info';
+            info.innerHTML = `
+                <div class="detail-title">${esc(v.title || v.id)}</div>
+                ${v.song ? `<div class="detail-song">♫ ${esc(v.song)}</div>` : ''}
+                <div class="detail-meta">${esc(v.date || '')} · 第 ${esc(v.id)} 期</div>
+                <div class="detail-actions"><button class="copy-btn" id="copyDetail">🔗 复制本期链接</button></div>
+            `;
+            info.querySelector('#copyDetail').addEventListener('click', () => copyLink(v));
+
+            const nav = document.createElement('div');
+            nav.className = 'detail-nav';
+            const prevBtn = document.createElement('button');
+            prevBtn.className = 'nav-btn';
+            prevBtn.textContent = prev ? `← 上一期 #${prev.id}` : '← 已是最新一期';
+            prevBtn.disabled = !prev;
+            if (prev) prevBtn.addEventListener('click', () => showDetail(prev.id));
+            const nextBtn = document.createElement('button');
+            nextBtn.className = 'nav-btn';
+            nextBtn.textContent = next ? `下一期 #${next.id} →` : '已是最早一期 →';
+            nextBtn.disabled = !next;
+            if (next) nextBtn.addEventListener('click', () => showDetail(next.id));
+            nav.appendChild(prevBtn);
+            nav.appendChild(nextBtn);
+            info.appendChild(nav);
+            card.appendChild(info);
+            wrap.appendChild(card);
+
+            app.innerHTML = '';
+            app.appendChild(wrap);
+        }
+
+        function filtered() {
+            const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
+            if (!tokens.length) return videos;
+            return videos.filter(v => {
+                const hay = ((v.title || '') + ' ' + (v.song || '')).toLowerCase();
+                return tokens.every(t => hay.includes(t));
+            });
+        }
+
+        function renderList() {
+            toolbar.style.display = 'flex';
+            const list = filtered();
+            countEl.textContent = `（共 ${videos.length} 期）`;
+            clearBtn.style.display = query ? 'block' : 'none';
+
+            const fragment = document.createDocumentFragment();
+            const info = document.createElement('div');
+            info.className = 'result-info';
+            info.textContent = query
+                ? `找到 ${list.length} / ${videos.length} 期 · 搜索“${query}”`
+                : `共 ${list.length} 期 · 按发布时间倒序`;
+            fragment.appendChild(info);
+
+            if (!list.length) {
+                const empty = document.createElement('div');
+                empty.className = 'empty';
+                empty.textContent = '😅 没有匹配的视频，换个关键词试试（歌名、歌手或标题）';
+                fragment.appendChild(empty);
+            } else {
+                const grid = document.createElement('div');
+                grid.className = 'video-grid';
+                list.forEach(v => {
+                    const card = document.createElement('article');
+                    card.className = 'video-card';
+                    card.appendChild(makeVideo(v, true));
+
+                    const infoEl = document.createElement('div');
+                    infoEl.className = 'video-info';
+                    const row = document.createElement('div');
+                    row.className = 'title-row';
+
+                    const title = document.createElement('a');
+                    title.className = 'title';
+                    title.href = '?v=' + encodeURIComponent(v.id);
+                    title.textContent = v.title || v.id || '未命名视频';
+                    title.title = '打开本期独立页面';
+                    title.addEventListener('click', e => {
+                        e.preventDefault();
+                        showDetail(v.id);
+                    });
+                    row.appendChild(title);
+
+                    const linkBtn = document.createElement('button');
+                    linkBtn.className = 'link-btn';
+                    linkBtn.textContent = '🔗';
+                    linkBtn.title = '复制本期链接';
+                    linkBtn.addEventListener('click', () => copyLink(v));
+                    row.appendChild(linkBtn);
+                    infoEl.appendChild(row);
+
+                    if (v.song) {
+                        const song = document.createElement('div');
+                        song.className = 'song';
+                        song.textContent = '♫ ' + v.song;
+                        song.title = v.song;
+                        infoEl.appendChild(song);
+                    }
+                    const meta = document.createElement('div');
+                    meta.className = 'meta';
+                    meta.textContent = (v.date || '') + ' · #' + v.id;
+                    infoEl.appendChild(meta);
+
+                    card.appendChild(infoEl);
+                    grid.appendChild(card);
+                });
+                fragment.appendChild(grid);
+            }
+
+            app.innerHTML = '';
+            app.appendChild(fragment);
+            setupLazy(app);
+        }
+
+        function render() {
+            const id = currentId();
+            if (id) renderDetail(id);
+            else renderList();
+        }
 
         async function loadVideos() {
-            const app = document.getElementById('app');
-
             try {
                 const response = await fetch(JSON_URL);
                 if (!response.ok) throw new Error(`HTTP ${response.status}`);
-                const videos = await response.json();
-
-                if (!videos || videos.length === 0) {
+                const data = await response.json();
+                if (!Array.isArray(data) || !data.length) {
                     app.innerHTML = '<div class="error">😅 暂无视频数据</div>';
                     return;
                 }
-
-                // 更新统计
-                document.getElementById('videoCount').textContent = `（共 ${videos.length} 期）`;
-
-                // 渲染视频卡片
-                const grid = document.createElement('div');
-                grid.className = 'video-grid';
-
-                videos.forEach(v => {
-                    const card = document.createElement('div');
-                    card.className = 'video-card';
-
-                    // 视频播放器
-                    const video = document.createElement('video');
-                    video.controls = true;
-                    video.preload = 'metadata';
-                    video.playsInline = true; // 移动端友好
-                    // 设置视频源
-                    const source = document.createElement('source');
-                    source.src = v.video_url;
-                    source.type = 'video/mp4';
-                    video.appendChild(source);
-                    // 如果视频无法播放，显示提示
-                    video.innerHTML += '您的浏览器不支持视频播放。';
-
-                    // 信息区
-                    const info = document.createElement('div');
-                    info.className = 'video-info';
-
-                    const titleEl = document.createElement('div');
-                    titleEl.className = 'title';
-                    titleEl.textContent = v.title || v.id || '未命名视频';
-
-                    const metaEl = document.createElement('div');
-                    metaEl.className = 'meta';
-                    metaEl.textContent = v.date || '';
-
-                    info.appendChild(titleEl);
-                    info.appendChild(metaEl);
-                    card.appendChild(video);
-                    card.appendChild(info);
-                    grid.appendChild(card);
-                });
-
-                app.innerHTML = '';
-                app.appendChild(grid);
-
+                videos = data;
+                render();
             } catch (err) {
                 console.error(err);
                 app.innerHTML = `
                     <div class="error">
-                        ❌ 加载视频列表失败：${err.message}<br>
+                        ❌ 加载视频列表失败：${esc(err.message)}<br>
                         <small style="color:#8b949e;font-size:13px;">请确认 videos.json 文件存在且格式正确。</small>
                     </div>
                 `;
             }
         }
+
+        searchInput.addEventListener('input', e => {
+            query = e.target.value.trim();
+            if (currentId()) showList();
+            else renderList();
+        });
+        clearBtn.addEventListener('click', () => {
+            query = '';
+            searchInput.value = '';
+            searchInput.focus();
+            renderList();
+        });
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') {
+                if (currentId()) showList();
+                else if (query) {
+                    query = '';
+                    searchInput.value = '';
+                    renderList();
+                }
+            }
+        });
+        window.addEventListener('popstate', render);
 
         loadVideos();
     </script>

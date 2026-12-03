@@ -1,860 +1,1003 @@
-[ 
+[
   {
     "id": "143",
     "title": "青山见我应如常，影子无冠也无裳",
     "date": "2026-06-10",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E7%8E%8B%E8%8F%B2%20-%20%E4%B8%BB%E8%A7%92_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E7%8E%8B%E8%8F%B2%20-%20%E4%B8%BB%E8%A7%92_720p.mp4",
+    "song": "王菲 - 主角"
   },
   {
     "id": "142",
     "title": "岁月如歌二十载，以梦为帆向未来",
     "date": "2026-04-26",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Gregorian%20-%2020%20Years_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Gregorian%20-%2020%20Years_720p.mp4",
+    "song": "Gregorian - 20 Years"
   },
   {
     "id": "141",
     "title": "不畏乌云遮望眼，踏破惊雷向云巅",
     "date": "2026-03-11",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/LSD%2CSia%2CDiplo%20-%20Thunderclouds_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/LSD%2CSia%2CDiplo%20-%20Thunderclouds_720p.mp4",
+    "song": "LSD,Sia,Diplo - Thunderclouds"
   },
   {
     "id": "140",
     "title": "天生灵石傲云霄，七十二变逐浪涛",
     "date": "2026-03-08",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%88%B4%E8%8D%83%20-%20%E6%82%9F%E7%A9%BA_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%88%B4%E8%8D%83%20-%20%E6%82%9F%E7%A9%BA_720p.mp4",
+    "song": "戴荃 - 悟空"
   },
   {
     "id": "139",
     "title": "似芬芳的花朵，似天边的云朵",
     "date": "2026-03-01",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%B5%B5%E9%9B%B7%20-%20%E6%9C%B5_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%B5%B5%E9%9B%B7%20-%20%E6%9C%B5_720p.mp4",
+    "song": "赵雷 - 朵"
   },
   {
     "id": "138",
     "title": "在荒芜中等待，静候春暖花开",
     "date": "2026-02-11",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Eagles%20-%20Waiting%20In%20The%20Weeds_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Eagles%20-%20Waiting%20In%20The%20Weeds_720p.mp4",
+    "song": "Eagles - Waiting In The Weeds"
   },
   {
     "id": "137",
     "title": "炽日青春光影繁，回看征途路漫漫",
     "date": "2026-02-07",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lorde%20-%20Tennis%20Court_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lorde%20-%20Tennis%20Court_720p.mp4",
+    "song": "Lorde - Tennis Court"
   },
   {
     "id": "136",
     "title": "世事一场大梦，几度秋凉相逢",
     "date": "2026-02-04",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/The%20Chain%20Gang%20of%201974%20-%20Sleepwalking_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/The%20Chain%20Gang%20of%201974%20-%20Sleepwalking_720p.mp4",
+    "song": "The Chain Gang of 1974 - Sleepwalking"
   },
   {
     "id": "135",
     "title": "寒夜微光，冬日芬芳",
     "date": "2026-01-28",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/ODESZA%20-%20La%20Ciudad_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/ODESZA%20-%20La%20Ciudad_720p.mp4",
+    "song": "ODESZA - La Ciudad"
   },
   {
     "id": "134",
     "title": "花季负尘霜，征途历沧桑",
     "date": "2026-01-21",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Mariah%20Carey%20-%20Close%20My%20Eyes_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Mariah%20Carey%20-%20Close%20My%20Eyes_720p.mp4",
+    "song": "Mariah Carey - Close My Eyes"
   },
   {
     "id": "133",
     "title": "梦远爱无疆，相思念更长",
     "date": "2026-01-14",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E7%89%B9%E5%88%AB%E7%9A%84%E6%83%B3%E5%BF%B5_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E7%89%B9%E5%88%AB%E7%9A%84%E6%83%B3%E5%BF%B5_720p.mp4",
+    "song": "赵传 - 特别的想念"
   },
   {
     "id": "132",
     "title": "思潮涌雾朦胧，静海孤帆见晴空",
     "date": "2026-01-07",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Oh%20Wonder%20-%20Ultralife_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Oh%20Wonder%20-%20Ultralife_720p.mp4",
+    "song": "Oh Wonder - Ultralife"
   },
   {
     "id": "131",
     "title": "青春岁月歌不休，一片初心到永久",
     "date": "2025-12-31",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/M%C3%AAl%C3%A9e%20-%20Built%20to%20Last_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/M%C3%AAl%C3%A9e%20-%20Built%20to%20Last_720p.mp4",
+    "song": "Mêlée - Built to Last"
   },
-   {
+  {
     "id": "130",
     "title": "历尽风霜千帆渡，岁月流转终不负",
     "date": "2025-12-25",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%88%98%E5%BE%B7%E5%8D%8E%20-%20%E4%BB%8A%E5%A4%A9_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%88%98%E5%BE%B7%E5%8D%8E%20-%20%E4%BB%8A%E5%A4%A9_720p.mp4",
+    "song": "刘德华 - 今天"
   },
   {
     "id": "129",
     "title": "长话短说，岁月如歌",
     "date": "2025-12-17",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Taylor%20Swift%20-%20long%20story%20short_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Taylor%20Swift%20-%20long%20story%20short_720p.mp4",
+    "song": "Taylor Swift - long story short"
   },
   {
     "id": "128",
     "title": "烟波江上暮云飞，静立苍茫候君归",
     "date": "2025-12-10",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Richard%20Marx%20-%20Right%20Here%20Waiting_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Richard%20Marx%20-%20Right%20Here%20Waiting_720p.mp4",
+    "song": "Richard Marx - Right Here Waiting"
   },
   {
     "id": "127",
     "title": "灯影摇晃夜语深，小巷青石印旧痕",
     "date": "2025-12-03",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Zeraphym%20%E5%85%AD%E7%BF%BC%E4%BD%BF%E5%BE%92%20-%20Memories%20Of%20You_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Zeraphym%20%E5%85%AD%E7%BF%BC%E4%BD%BF%E5%BE%92%20-%20Memories%20Of%20You_720p.mp4",
+    "song": "Zeraphym 六翼使徒 - Memories Of You"
   },
   {
     "id": "126",
     "title": "碎梦一脉连，春声在清泉",
     "date": "2025-11-26",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Backstreet%20Boys%20-%20Shattered_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Backstreet%20Boys%20-%20Shattered_720p.mp4",
+    "song": "Backstreet Boys - Shattered"
   },
   {
     "id": "125",
     "title": "孤光一点坠凡尘，梦引清辉照故人",
     "date": "2025-11-19",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Maroon%205%20-%20Lost%20Stars_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Maroon%205%20-%20Lost%20Stars_720p.mp4",
+    "song": "Maroon 5 - Lost Stars"
   },
   {
     "id": "124",
     "title": "玉骨冰肌散暗香，月光清辉自芬芳",
     "date": "2025-11-12",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%BC%A0%E9%9F%B6%E6%B6%B5%20-%20%E6%A2%A6%E9%87%8C%E8%8A%B1_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%BC%A0%E9%9F%B6%E6%B6%B5%20-%20%E6%A2%A6%E9%87%8C%E8%8A%B1_720p.mp4",
+    "song": "张韶涵 - 梦里花"
   },
   {
     "id": "123",
     "title": "万古寒霜凛冬埋，相逢春风化雪开",
     "date": "2025-11-05",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Born%20to%20Be%20Yours_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Born%20to%20Be%20Yours_720p.mp4",
+    "song": "Kygo,Imagine Dragons - Born to Be Yours"
   },
   {
     "id": "122",
     "title": "沃土千里接苍茫，梦想破壳向霞光",
     "date": "2025-10-29",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%BD%90%E8%B1%AB%2C%20%E6%BD%98%E8%B6%8A%E4%BA%91%20-%20%E6%A2%A6%E7%94%B0_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%BD%90%E8%B1%AB%2C%20%E6%BD%98%E8%B6%8A%E4%BA%91%20-%20%E6%A2%A6%E7%94%B0_720p.mp4",
+    "song": "齐豫, 潘越云 - 梦田"
   },
   {
     "id": "121",
     "title": "纵隔远山心未忘，历经千险梦亦香",
     "date": "2025-10-22",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/TheFatRat%20Laura%20Brehm%20-%20Monody_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/TheFatRat%20Laura%20Brehm%20-%20Monody_720p.mp4",
+    "song": "TheFatRat Laura Brehm - Monody"
   },
   {
     "id": "120",
     "title": "挥手告别旧时光，自由路上任翱翔",
     "date": "2025-10-15",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Send%20Them%20Off_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Send%20Them%20Off_720p.mp4",
+    "song": "Bastille - Send Them Off!"
   },
   {
     "id": "119",
     "title": "圆月高悬照人间，玉盘皎洁铸诗篇",
     "date": "2025-10-06",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%9D%A8%E5%9D%A4%20-%20%E6%9C%88%E5%84%BF%E5%9C%86_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%9D%A8%E5%9D%A4%20-%20%E6%9C%88%E5%84%BF%E5%9C%86_720p.mp4",
+    "song": "杨坤 - 月儿圆"
   },
   {
     "id": "118",
     "title": "暮色苍茫淹旧梦，心随孤雁向空城",
     "date": "2025-09-30",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Ennio%20Morricone%20-%20Un%20Amico%20(Album%20Version)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Ennio%20Morricone%20-%20Un%20Amico%20(Album%20Version)_720p.mp4",
+    "song": "Ennio Morricone - Un Amico (Album Version)"
   },
   {
     "id": "117",
     "title": "时光碾碎旧时伤，终将风雨酿晴光",
     "date": "2025-09-24",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Shawn%20Mendes%20-%20Stitches_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Shawn%20Mendes%20-%20Stitches_720p.mp4",
+    "song": "Shawn Mendes - Stitches"
   },
   {
     "id": "116",
     "title": "冰莹如梦，至爱无声",
     "date": "2025-09-17",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Justin%20Timberlake%2CChris%20Stapleton%20-%20Say%20Something_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Justin%20Timberlake%2CChris%20Stapleton%20-%20Say%20Something_720p.mp4",
+    "song": "Justin Timberlake,Chris Stapleton - Say Something"
   },
   {
     "id": "115",
     "title": "逐光忘忧舞，绽放在夜幕",
     "date": "2025-09-10",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lady%20Antebellum%20-%20Bartender_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lady%20Antebellum%20-%20Bartender_720p.mp4",
+    "song": "Lady Antebellum - Bartender"
   },
   {
     "id": "114",
     "title": "用爱作帆，以梦为伴",
     "date": "2025-09-04",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Take%20That%20-%20You%20And%20Me_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Take%20That%20-%20You%20And%20Me_720p.mp4",
+    "song": "Take That - You And Me"
   },
   {
     "id": "113",
     "title": "摘下满天星，追梦万里行",
     "date": "2025-08-27",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%83%91%E5%B0%91%E7%A7%8B%20-%20%E6%91%98%E4%B8%8B%E6%BB%A1%E5%A4%A9%E6%98%9F_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%83%91%E5%B0%91%E7%A7%8B%20-%20%E6%91%98%E4%B8%8B%E6%BB%A1%E5%A4%A9%E6%98%9F_720p.mp4",
+    "song": "郑少秋 - 摘下满天星"
   },
   {
     "id": "112",
     "title": "日月轮转春复秋，唯有真情永不朽",
     "date": "2025-08-20",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/The%20Chainsmokers%2CPhoebe%20Ryan%20-%20All%20We%20Know_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/The%20Chainsmokers%2CPhoebe%20Ryan%20-%20All%20We%20Know_720p.mp4",
+    "song": "The Chainsmokers,Phoebe Ryan - All We Know"
   },
   {
     "id": "111",
     "title": "心似羽毛轻旋舞，情如潮汐迟未赴",
     "date": "2025-08-13",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Delayed%20Devotion_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Delayed%20Devotion_720p.mp4",
+    "song": "Duffy - Delayed Devotion"
   },
   {
     "id": "110",
     "title": "岁月镀上温柔光，芬芳溜进小轩窗",
     "date": "2025-08-06",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Coldplay%2CBeyonc%C3%A9%20-%20Hymn%20For%20The%20Weekend_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Coldplay%2CBeyonc%C3%A9%20-%20Hymn%20For%20The%20Weekend_720p.mp4",
+    "song": "Coldplay,Beyoncé - Hymn For The Weekend"
   },
   {
     "id": "109",
     "title": "漫步晴光沐暖阳，微风拂面草木芳",
     "date": "2025-07-30",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Travis%20-%20Walking%20In%20The%20Sun_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Travis%20-%20Walking%20In%20The%20Sun_720p.mp4",
+    "song": "Travis - Walking In The Sun"
   },
   {
     "id": "108",
     "title": "当K宝遇上F1电影主题曲",
     "date": "2025-07-23",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/F1%20The%20Movie_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/F1%20The%20Movie_720p.mp4",
+    "song": "Hans Zimmer - F1"
   },
   {
     "id": "107",
     "title": "战旗如卷，狂野冰原",
     "date": "2025-07-16",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Matoma%20Will%20Smith%20-%20Wild%20Wild%20West%20(Matoma%20Remix)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Matoma%20Will%20Smith%20-%20Wild%20Wild%20West%20(Matoma%20Remix)_720p.mp4",
+    "song": "Matoma Will Smith - Wild Wild West (Matoma Remix)"
   },
   {
     "id": "106",
     "title": "待到云开月明时，自是水到渠成日",
     "date": "2025-06-25",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Nickelback-Someday_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Nickelback-Someday_720p.mp4",
+    "song": "Nickelback - Someday"
   },
-    {
+  {
     "id": "105",
     "title": "深藏珠玉待华光， 夜海沉舟蓄浪沧",
     "date": "2025-06-19",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Amy%20MacDonald%20-%20Your%20Time%20Will%20Come_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Amy%20MacDonald%20-%20Your%20Time%20Will%20Come_720p.mp4",
+    "song": "Amy MacDonald - Your Time Will Come"
   },
   {
     "id": "104",
     "title": "疏帘半卷夜朦胧， 一枕烟波月影重",
     "date": "2025-06-12",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%D0%9F%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0%20%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0%20-%20%D0%9A%D0%BE%D0%BB%D1%8B%D0%B1%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%D0%9F%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0%20%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0%20-%20%D0%9A%D0%BE%D0%BB%D1%8B%D0%B1%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_720p.mp4",
+    "song": "Полина Гагарина - Колыбельная"
   },
   {
     "id": "103",
     "title": "春风唤醒万物苏，暖阳惬意醉心湖",
     "date": "2025-06-11",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Knock%20Knock_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Knock%20Knock_720p.mp4",
+    "song": "Lenka - Knock Knock"
   },
-    {
+  {
     "id": "102",
     "title": "夜褪残星晓色开，风收冷露暖光来",
     "date": "2025-06-10",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Daylight_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Daylight_720p.mp4",
+    "song": "Maroon 5 - Daylight"
   },
-    {
+  {
     "id": "101",
     "title": "晨光破晓露初晞，风抚新桃燕影低",
     "date": "2025-06-09",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Beautiful%20Day_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Beautiful%20Day_720p.mp4",
+    "song": "U2 - Beautiful Day"
   },
   {
     "id": "100",
     "title": "平芜尽处暮烟流，万里凭栏楚天秋",
     "date": "2025-06-08",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Stop%20And%20Stare_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Stop%20And%20Stare_720p.mp4",
+    "song": "OneRepublic - Stop And Stare"
   },
   {
     "id": "099",
     "title": "童趣犹如画卷长，纯真烂漫胜花香",
     "date": "2025-06-01",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lukas%20Graham%20-%20Mama%20Said_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lukas%20Graham%20-%20Mama%20Said_720p.mp4",
+    "song": "Lukas Graham - Mama Said"
   },
   {
     "id": "098",
     "title": "清风过山岗，不见梨花香",
     "date": "2025-05-31",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Kygo%20Ed%20Sheeran%20-%20I%20See%20Fire%20(Kygo%20Remix)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Kygo%20Ed%20Sheeran%20-%20I%20See%20Fire%20(Kygo%20Remix)_720p.mp4",
+    "song": "Kygo Ed Sheeran - I See Fire (Kygo Remix)"
   },
   {
     "id": "097",
     "title": "萍踪莫问水西东，春风原在掌心中",
     "date": "2025-04-26",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Bon%20Jovi%20-%20Welcome%20To%20Wherever%20You%20Are_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Bon%20Jovi%20-%20Welcome%20To%20Wherever%20You%20Are_720p.mp4",
+    "song": "Bon Jovi - Welcome To Wherever You Are"
   },
   {
     "id": "096",
     "title": "璀璨天河挂九霄，银波万点逐风摇",
     "date": "2025-04-16",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Ed%20Sheeran%20-%20Celestial_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Ed%20Sheeran%20-%20Celestial_720p.mp4",
+    "song": "Ed Sheeran - Celestial"
   },
   {
     "id": "095",
     "title": "美在冰面，爱在心田",
     "date": "2025-04-09",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Blackmill%20-%20Love%20at%20Heart_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Blackmill%20-%20Love%20at%20Heart_720p.mp4",
+    "song": "Blackmill - Love at Heart"
   },
   {
     "id": "094",
     "title": "踏风逐日步入飞，青山过尽是朝晖",
     "date": "2025-04-02",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Running_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Running_720p.mp4",
+    "song": "David Archuleta - Running"
   },
   {
     "id": "093",
     "title": "灯影摇红夜未央，一曲霓裳到晓光",
     "date": "2025-03-26",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Dua%20Lipa%20-%20Dance%20The%20Night_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Dua%20Lipa%20-%20Dance%20The%20Night_720p.mp4",
+    "song": "Dua Lipa - Dance The Night"
   },
   {
     "id": "092",
     "title": "心向天边逐梦飞，自由如翼爱相随",
     "date": "2025-03-05",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Wovoka%20Gentle%20-%201%2C000%20Opera%20Singers%20Working%20in%20Starbucks%20(Single)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Wovoka%20Gentle%20-%201%2C000%20Opera%20Singers%20Working%20in%20Starbucks%20(Single)_720p.mp4",
+    "song": "Wovoka Gentle - 1,000 Opera Singers Working in Starbucks (Single)"
   },
   {
     "id": "091",
     "title": "梦中羽翼舞翩跹，灵雀翔空跨紫烟",
     "date": "2025-03-12",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Richard%20Clayderman%20-%20%E6%A2%A6%E4%B8%AD%E7%9A%84%E9%B8%9F_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Richard%20Clayderman%20-%20%E6%A2%A6%E4%B8%AD%E7%9A%84%E9%B8%9F_720p.mp4",
+    "song": "Richard Clayderman - 梦中的鸟"
   },
   {
     "id": "090",
     "title": "蓝非绝色何须染，心事如秋月自寒",
     "date": "2025-03-05",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Keith%20Urban%20-%20Blue%20Ain't%20Your%20Color_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Keith%20Urban%20-%20Blue%20Ain't%20Your%20Color_720p.mp4",
+    "song": "Keith Urban - Blue Ain't Your Color"
   },
   {
     "id": "089",
     "title": "于无声处绽放，于寂静处芬芳",
     "date": "2025-02-26",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Gorillaz%2CAdeleye%20Omotayo%20-%20Silent%20Running%20(feat.%20Adeleye%20Omotayo)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Gorillaz%2CAdeleye%20Omotayo%20-%20Silent%20Running%20(feat.%20Adeleye%20Omotayo)_720p.mp4",
+    "song": "Gorillaz,Adeleye Omotayo - Silent Running (feat. Adeleye Omotayo)"
   },
   {
     "id": "088",
     "title": "天机难测似云烟，秀笔轻描画此篇",
     "date": "2025-02-25",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Oasis%20-%20The%20Masterplan_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Oasis%20-%20The%20Masterplan_720p.mp4",
+    "song": "Oasis - The Masterplan"
   },
   {
     "id": "087",
     "title": "翩翩彩蝶舞花间，翅展云锦霞光点",
     "date": "2025-02-12",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%8A%B1%E8%9D%B4%E8%9D%B6_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%8A%B1%E8%9D%B4%E8%9D%B6_720p.mp4",
+    "song": "田丰 - 花蝴蝶"
   },
   {
     "id": "086",
     "title": "欲买桂花同载酒，不似昔日少年游",
     "date": "2025-02-04",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E4%BB%BB%E8%B4%A4%E9%BD%90%20-%20%E5%B0%91%E5%B9%B4%E6%B8%B8_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E4%BB%BB%E8%B4%A4%E9%BD%90%20-%20%E5%B0%91%E5%B9%B4%E6%B8%B8_720p.mp4",
+    "song": "任贤齐 - 少年游"
   },
   {
     "id": "085",
     "title": "鱼戏莲叶间，莲叶何田田",
     "date": "2025-02-03",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%B1%BC%E6%88%8F%E8%8E%B2%E5%8F%B6%E9%97%B4-%E5%8E%A6%E9%97%A8%E5%85%AD%E4%B8%AD%E5%90%88%E5%94%B1%E5%9B%A2_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%B1%BC%E6%88%8F%E8%8E%B2%E5%8F%B6%E9%97%B4-%E5%8E%A6%E9%97%A8%E5%85%AD%E4%B8%AD%E5%90%88%E5%94%B1%E5%9B%A2_720p.mp4",
+    "song": "厦门六中合唱团 - 鱼戏莲叶间"
   },
   {
     "id": "084",
     "title": "独步江湖赏云霞，一曲长歌走天涯",
     "date": "2025-02-02",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%A4%A9%E5%A2%89%E5%9F%8E_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%A4%A9%E5%A2%89%E5%9F%8E_720p.mp4",
+    "song": "小旭音乐 - 天墉城"
   },
   {
     "id": "083",
     "title": "我心悠悠寄明月，月色皎洁白如雪",
     "date": "2025-02-01",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%AF%84%E6%98%8E%E6%9C%88-SING%E5%A5%B3%E5%9B%A2_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%AF%84%E6%98%8E%E6%9C%88-SING%E5%A5%B3%E5%9B%A2_720p.mp4",
+    "song": "SING女团 - 寄明月"
   },
   {
     "id": "082",
     "title": "扬帆起航逐愿望，乘风破浪向海洋",
     "date": "2025-01-31",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%83%A1%E5%BD%A6%E6%96%8C%20-%20%E6%84%BF%E6%9C%9B_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%83%A1%E5%BD%A6%E6%96%8C%20-%20%E6%84%BF%E6%9C%9B_720p.mp4",
+    "song": "胡彦斌 - 愿望"
   },
   {
     "id": "081",
     "title": "曼妙舞姿，漫长相思",
     "date": "2025-01-30",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/haixiao%20-%20Unrequited%20Love_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/haixiao%20-%20Unrequited%20Love_720p.mp4",
+    "song": "haixiao - Unrequited Love"
   },
   {
     "id": "080",
     "title": "花好月圆人长久，轻歌曼舞美永留",
     "date": "2025-01-29",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%88%81%E5%AF%92%20-%20%E8%8A%B1%E5%A5%BD%E6%9C%88%E5%9C%86_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%88%81%E5%AF%92%20-%20%E8%8A%B1%E5%A5%BD%E6%9C%88%E5%9C%86_720p.mp4",
+    "song": "刁寒 - 花好月圆"
   },
   {
     "id": "079",
     "title": "月满西楼春色暖，心之所向是团圆",
     "date": "2025-01-28",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%B7%AB%E5%90%AF%E8%B4%A4-%E5%9B%A2%E5%9C%86_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%B7%AB%E5%90%AF%E8%B4%A4-%E5%9B%A2%E5%9C%86_720p.mp4",
+    "song": "巫启贤 - 团圆"
   },
   {
     "id": "078",
     "title": "银龙腾飞辞旧岁，金蛇狂舞贺新春",
     "date": "2025-01-27",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E4%B8%AD%E5%9B%BD%E5%B9%BF%E6%92%AD%E6%B0%91%E6%97%8F%E4%B9%90%E5%9B%A2%20-%20%E9%87%91%E8%9B%87%E7%8B%82%E8%88%9E%20(%E4%B8%AD%E5%9B%BD%E4%BC%A0%E7%BB%9F%E6%B0%91%E6%97%8F%E9%9F%B3%E4%B9%90)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E4%B8%AD%E5%9B%BD%E5%B9%BF%E6%92%AD%E6%B0%91%E6%97%8F%E4%B9%90%E5%9B%A2%20-%20%E9%87%91%E8%9B%87%E7%8B%82%E8%88%9E%20(%E4%B8%AD%E5%9B%BD%E4%BC%A0%E7%BB%9F%E6%B0%91%E6%97%8F%E9%9F%B3%E4%B9%90)_720p.mp4",
+    "song": "中国广播民族乐团 - 金蛇狂舞 (中国传统民族音乐)"
   },
   {
     "id": "077",
     "title": "曼舞轻盈永流芳，传世杰作美名扬",
     "date": "2025-01-22",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Madonna%20-%20Masterpiece_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Madonna%20-%20Masterpiece_720p.mp4",
+    "song": "Madonna - Masterpiece"
   },
   {
     "id": "076",
     "title": "烦恼褪尽风清扬，幸福快乐在身旁",
     "date": "2025-01-15",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Tyler%20Ward%20-%20Problem%20(Acoustic)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Tyler%20Ward%20-%20Problem%20(Acoustic)_720p.mp4",
+    "song": "Tyler Ward - Problem (Acoustic)"
   },
   {
     "id": "075",
     "title": "冰面晶莹映火红，炽热跃动舞寒冬",
     "date": "2025-01-08",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Bebe%20Rexha%20-%20Ferrari_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Bebe%20Rexha%20-%20Ferrari_720p.mp4",
+    "song": "Bebe Rexha - Ferrari"
   },
   {
     "id": "074",
     "title": "岁月悠悠荡清波，光阴流转汇成河",
     "date": "2024-12-31",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E7%BD%97%E5%A4%A7%E4%BD%91%20-%20%E5%85%89%E9%98%B4%E7%9A%84%E6%95%85%E4%BA%8B_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E7%BD%97%E5%A4%A7%E4%BD%91%20-%20%E5%85%89%E9%98%B4%E7%9A%84%E6%95%85%E4%BA%8B_720p.mp4",
+    "song": "罗大佑 - 光阴的故事"
   },
   {
     "id": "073",
     "title": "春花秋月皆过客，往事如烟化成歌",
     "date": "2024-12-25",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Wham!%20-%20Last%20Christmas%20(Single%20Version)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Wham!%20-%20Last%20Christmas%20(Single%20Version)_720p.mp4",
+    "song": "Wham! - Last Christmas (Single Version)"
   },
   {
     "id": "072",
     "title": "年华似水青丝叹，岁月悠然路漫漫",
     "date": "2024-12-18",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%97%B6%E5%85%89%E8%83%B6%E5%9B%8A%20-%20%E9%9D%92%E4%B8%9D_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%97%B6%E5%85%89%E8%83%B6%E5%9B%8A%20-%20%E9%9D%92%E4%B8%9D_720p.mp4",
+    "song": "时光胶囊 - 青丝"
   },
   {
     "id": "071",
     "title": "冰雪上的精灵，舞步美妙轻盈",
     "date": "2024-12-11",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Sia%20-%20Snowman_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Sia%20-%20Snowman_720p.mp4",
+    "song": "Sia - Snowman"
   },
   {
     "id": "070",
     "title": "月色如梦忆往昔，传世永恒在心底",
     "date": "2024-12-04",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Rascal%20Flatts%20-%20Rewind_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Rascal%20Flatts%20-%20Rewind_720p.mp4",
+    "song": "Rascal Flatts - Rewind"
   },
   {
     "id": "069",
     "title": "檐边听尽雨声鸣，何妨吟啸且徐行",
     "date": "2024-10-07",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Ed%20Sheeran%20-%20Stop%20The%20Rain_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Ed%20Sheeran%20-%20Stop%20The%20Rain_720p.mp4",
+    "song": "Ed Sheeran - Stop The Rain"
   },
   {
     "id": "068",
     "title": "长亭古道暮云低，日落远山影依稀",
     "date": "2024-10-06",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Alicia%20Keys%20-%20If%20I%20Ain't%20Got%20You_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Alicia%20Keys%20-%20If%20I%20Ain't%20Got%20You_720p.mp4",
+    "song": "Alicia Keys - If I Ain't Got You"
   },
   {
     "id": "067",
     "title": "凉露沾衣寒光照，月撒孤舟影寂寥",
     "date": "2024-10-05",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%9E%97%E5%AE%A5%E5%98%89-%E6%AE%8B%E9%85%B7%E6%9C%88%E5%85%89_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%9E%97%E5%AE%A5%E5%98%89-%E6%AE%8B%E9%85%B7%E6%9C%88%E5%85%89_720p.mp4",
+    "song": "林宥嘉 - 残酷月光"
   },
   {
     "id": "066",
     "title": "璞玉匠心细雕琢，方得瑰宝映清波",
     "date": "2024-10-04",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Savage%20Garden%20-%20Crash%20and%20Burn_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Savage%20Garden%20-%20Crash%20and%20Burn_720p.mp4",
+    "song": "Savage Garden - Crash and Burn"
   },
   {
     "id": "065",
     "title": "秋风起北疆，枫叶舞红装",
     "date": "2024-10-03",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%BC%A0%E6%99%BA%E9%9C%96%2C%E8%AE%B8%E7%A7%8B%E6%80%A1%20-%20%E7%89%87%E7%89%87%E6%9E%AB%E5%8F%B6%E6%83%85_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%BC%A0%E6%99%BA%E9%9C%96%2C%E8%AE%B8%E7%A7%8B%E6%80%A1%20-%20%E7%89%87%E7%89%87%E6%9E%AB%E5%8F%B6%E6%83%85_720p.mp4",
+    "song": "张智霖,许秋怡 - 片片枫叶情"
   },
   {
     "id": "064",
     "title": "琴音绕梁意绵绵，云淡风轻笑语连",
     "date": "2024-10-02",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Michael%20Bubl%C3%A9%20-%20Feeling%20Good_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Michael%20Bubl%C3%A9%20-%20Feeling%20Good_720p.mp4",
+    "song": "Michael Bublé - Feeling Good"
   },
   {
     "id": "063",
     "title": "深情如歌轻声唱，共绘世间真华章",
     "date": "2024-10-01",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/The%20Chainsmokers%2CColdplay%20-%20Something%20Just%20Like%20This_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/The%20Chainsmokers%2CColdplay%20-%20Something%20Just%20Like%20This_720p.mp4",
+    "song": "The Chainsmokers,Coldplay - Something Just Like This"
   },
   {
     "id": "062",
     "title": "绰约含羞待，一笑百媚来",
     "date": "2024-09-30",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/The%20Centurians%20-%20Bullwinkle%2C%20Pt.%202%20(From%20Pulp%20Fiction)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/The%20Centurians%20-%20Bullwinkle%2C%20Pt.%202%20(From%20Pulp%20Fiction)_720p.mp4",
+    "song": "The Centurians - Bullwinkle, Pt. 2 (From Pulp Fiction)"
   },
   {
     "id": "061",
     "title": "迎接朝霞破晓，沐浴晨光荣耀",
     "date": "2024-09-25",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Natasha%20Bedingfield%20-%20Strip%20Me_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Natasha%20Bedingfield%20-%20Strip%20Me_720p.mp4",
+    "song": "Natasha Bedingfield - Strip Me"
   },
   {
     "id": "060",
     "title": "月色飘落华裳间，恍若仙境凡尘远",
     "date": "2024-09-17",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Toploader%20-%20Dancing%20in%20The%20Moonlight_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Toploader%20-%20Dancing%20in%20The%20Moonlight_720p.mp4",
+    "song": "Toploader - Dancing in The Moonlight"
   },
   {
     "id": "059",
     "title": "波澜云烟间，一笑皆过眼",
     "date": "2024-09-11",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Calvin%20Harris%2CEllie%20Goulding%20-%20Outside_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Calvin%20Harris%2CEllie%20Goulding%20-%20Outside_720p.mp4",
+    "song": "Calvin Harris,Ellie Goulding - Outside"
   },
   {
     "id": "058",
     "title": "破碎的水晶迎向阳光，折射的虹彩绚丽明亮",
     "date": "2024-09-04",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Linkin%20Park%20-%20Iridescent_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Linkin%20Park%20-%20Iridescent_720p.mp4",
+    "song": "Linkin Park - Iridescent"
   },
   {
     "id": "057",
     "title": "如梦如画美无边，灿烂绚丽天地间",
     "date": "2024-08-28",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/olympic%20ayres%20-%20magic_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/olympic%20ayres%20-%20magic_720p.mp4",
+    "song": "Olympic Ayres - Magic"
   },
   {
     "id": "056",
     "title": "柳丝轻拂水波漾，桃花笑映旧时光",
     "date": "2024-08-21",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Little%20Games_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Little%20Games_720p.mp4",
+    "song": "The Colourist - Little Games"
   },
   {
     "id": "055",
     "title": "风雨任飘摇，踏破万重滔",
     "date": "2024-08-14",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%91%A8%E5%8D%8E%E5%81%A5%20-%20%E6%88%91%E6%98%AF%E6%98%8E%E6%98%9F_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%91%A8%E5%8D%8E%E5%81%A5%20-%20%E6%88%91%E6%98%AF%E6%98%8E%E6%98%9F_720p.mp4",
+    "song": "Guy Sebastian - Before I Go"
   },
   {
     "id": "054",
     "title": "星辰轨迹画苍穹，故事万千在其中",
     "date": "2024-08-08",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%91%A8%E5%8D%8E%E5%81%A5%20-%20%E6%88%91%E6%98%AF%E6%98%8E%E6%98%9F_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%91%A8%E5%8D%8E%E5%81%A5%20-%20%E6%88%91%E6%98%AF%E6%98%8E%E6%98%9F_720p.mp4",
+    "song": "周华健 - 我是明星"
   },
   {
     "id": "053",
     "title": "寒冰晶莹洁白，舞步多姿多彩",
     "date": "2024-07-31",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/B%20What%20U%20Wanna%20B_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/B%20What%20U%20Wanna%20B_720p.mp4",
+    "song": "Darin - B What U Wanna B"
   },
   {
     "id": "052",
     "title": "圣火光明映云天，生生不息传人间",
     "date": "2024-07-26",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Sydney%20Children's%20Choir%2CTina%20Arena%2CMelbourne%20Symphony%20Orchestra%20-%20The%20Flame_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Sydney%20Children's%20Choir%2CTina%20Arena%2CMelbourne%20Symphony%20Orchestra%20-%20The%20Flame_720p.mp4",
+    "song": "Sydney Children's Choir,Tina Arena,Melbourne Symphony Orchestra - The Flame"
   },
   {
     "id": "051",
     "title": "玉蝶翩翩凌碧霄，曼舞飞扬似仙谣",
     "date": "2024-07-17",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Madonna%20-%20Jump_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Madonna%20-%20Jump_720p.mp4",
+    "song": "Madonna - Jump"
   },
   {
     "id": "050",
     "title": "原野的花儿盛开，心上的花儿漫来",
     "date": "2024-07-10",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%5B%E6%B0%91%E6%AD%8C%E4%B8%AD%E5%9B%BD%5D%E7%94%98%E8%82%83%E8%8A%B1%E5%84%BF%E6%94%B9%E7%BC%96%E3%80%8A%E5%BF%83%E4%B8%8A%E7%9A%84%E8%8A%B1%E5%84%BF%E6%BC%AB%E6%9D%A5%E3%80%8B_%E6%BC%94%E5%94%B1%EF%BC%9A%E5%B8%B8%E9%9B%85%E7%90%BC_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%5B%E6%B0%91%E6%AD%8C%E4%B8%AD%E5%9B%BD%5D%E7%94%98%E8%82%83%E8%8A%B1%E5%84%BF%E6%94%B9%E7%BC%96%E3%80%8A%E5%BF%83%E4%B8%8A%E7%9A%84%E8%8A%B1%E5%84%BF%E6%BC%AB%E6%9D%A5%E3%80%8B_%E6%BC%94%E5%94%B1%EF%BC%9A%E5%B8%B8%E9%9B%85%E7%90%BC_720p.mp4",
+    "song": "心上的花儿漫来 - 常雅琼"
   },
   {
     "id": "049",
     "title": "善良最锋芒，柔心亦刚强",
     "date": "2024-07-03",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Felix%20Cartal%3B%20Selena%20Gomez%20-%20Kill%20Em%20With%20Kindness%20(Felix%20Cartal%20Remix)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Felix%20Cartal%3B%20Selena%20Gomez%20-%20Kill%20Em%20With%20Kindness%20(Felix%20Cartal%20Remix)_720p.mp4",
+    "song": "Felix Cartal; Selena Gomez - Kill Em With Kindness (Felix Cartal Remix)"
   },
   {
     "id": "048",
     "title": "皎皎明月升夜空，银河倾洒映苍穹",
     "date": "2024-06-26",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Four%20Out%20Of%20Five_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Four%20Out%20Of%20Five_720p.mp4",
+    "song": "Arctic Monkeys - Four Out Of Five"
   },
   {
     "id": "047",
     "title": "光芒照亮前行路，驱散阴霾现坦途",
     "date": "2024-06-19",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Linkin%20Park%20-%20One%20More%20Light_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Linkin%20Park%20-%20One%20More%20Light_720p.mp4",
+    "song": "Linkin Park - One More Light"
   },
   {
     "id": "046",
     "title": "小荷尖角映朝阳，雏凤清声展翅翔",
     "date": "2024-06-12",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/James%20Blunt%20-%20Annie_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/James%20Blunt%20-%20Annie_720p.mp4",
+    "song": "James Blunt - Annie"
   },
   {
     "id": "045",
     "title": "芒种时节万物长，辛勤耕耘待收仓",
     "date": "2024-06-05",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%9F%B3%E9%98%99%E8%AF%97%E5%90%AC%20%E8%B5%B5%E6%96%B9%E5%A9%A7%20-%20%E8%8A%92%E7%A7%8D_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%9F%B3%E9%98%99%E8%AF%97%E5%90%AC%20%E8%B5%B5%E6%96%B9%E5%A9%A7%20-%20%E8%8A%92%E7%A7%8D_720p.mp4",
+    "song": "音阙诗听 赵方婧 - 芒种"
   },
   {
     "id": "044",
     "title": "星夜欢歌起，璀璨不停息",
     "date": "2024-05-15",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/77%20Bombay%20Street%20-%20Karaoke%20Girl_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/77%20Bombay%20Street%20-%20Karaoke%20Girl_720p.mp4",
+    "song": "77 Bombay Street - Karaoke Girl"
   },
   {
     "id": "043",
     "title": "蝴蝶翩跹丛中旋，美丽芬芳留心间",
     "date": "2024-05-08",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Belinda%20Carlisle%20-%20Circle%20In%20The%20Sand_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Belinda%20Carlisle%20-%20Circle%20In%20The%20Sand_720p.mp4",
+    "song": "Belinda Carlisle - Circle In The Sand"
   },
   {
     "id": "042",
     "title": "独步世间英气扬，魅力四射自芬芳",
     "date": "2024-05-01",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Miss%20Independent_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Miss%20Independent_720p.mp4",
+    "song": "Ne-yo - Miss Independent"
   },
   {
     "id": "041",
     "title": "女儿红酒映金樽，一坛佳酿待芳春",
     "date": "2024-04-26",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%99%88%E5%B0%91%E5%8D%8E%20-%20%E4%B9%9D%E4%B9%9D%E5%A5%B3%E5%84%BF%E7%BA%A2_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%99%88%E5%B0%91%E5%8D%8E%20-%20%E4%B9%9D%E4%B9%9D%E5%A5%B3%E5%84%BF%E7%BA%A2_720p.mp4",
+    "song": "陈少华 - 九九女儿红"
   },
   {
     "id": "040",
     "title": "微风拂绿水，春意随心飞",
     "date": "2024-04-17",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Justin%20Timberlake%20-%20Breeze%20Off%20the%20Pond_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Justin%20Timberlake%20-%20Breeze%20Off%20the%20Pond_720p.mp4",
+    "song": "Justin Timberlake - Breeze Off the Pond"
   },
   {
     "id": "039",
     "title": "漫天的柳絮纷飞，美好的回忆相随",
     "date": "2024-04-10",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Daft%20Punk%20-%20Random%20Access%20Memories%20(Vanderway%20Edit)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Daft%20Punk%20-%20Random%20Access%20Memories%20(Vanderway%20Edit)_720p.mp4",
+    "song": "Daft Punk - Random Access Memories (Vanderway Edit)"
   },
   {
     "id": "038",
     "title": "四月上春山，莺歌正呢喃",
     "date": "2024-04-03",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E4%B8%8A%E6%98%A5%E5%B1%B1_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E4%B8%8A%E6%98%A5%E5%B1%B1_720p.mp4",
+    "song": "张超 - 上春山"
   },
   {
     "id": "037",
     "title": "春回大地，情暖四季",
     "date": "2024-03-27",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Herbert%20von%20Karajan%20-%20The%20Four%20Seasons%2C%20Concerto%20No.%201%20in%20E%20(La%20primavera%20Spring)%20RV269%20(Op.%208%20No.%201)I.%20Allegro_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Herbert%20von%20Karajan%20-%20The%20Four%20Seasons%2C%20Concerto%20No.%201%20in%20E%20(La%20primavera%20Spring)%20RV269%20(Op.%208%20No.%201)I.%20Allegro_720p.mp4",
+    "song": "Herbert von Karajan - The Four Seasons, Concerto No. 1 in E (La primavera Spring) RV269 (Op. 8 No. 1)I. Allegro"
   },
   {
     "id": "036",
     "title": "背后的冷眼目光，抵不过前路光亮",
     "date": "2024-03-20",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%D0%90%D0%94%D0%9B%D0%98%D0%9D%20-%20%D0%97%D0%B0%20%D1%81%D0%BF%D0%B8%D0%BD%D0%BE%D0%B9_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%D0%90%D0%94%D0%9B%D0%98%D0%9D%20-%20%D0%97%D0%B0%20%D1%81%D0%BF%D0%B8%D0%BD%D0%BE%D0%B9_720p.mp4",
+    "song": "АДЛИН - За спиной"
   },
   {
     "id": "035",
     "title": "紫罗兰的梦境，俯身静静聆听",
     "date": "2024-03-16",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Mansionair%20-%20Violet%20City_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Mansionair%20-%20Violet%20City_720p.mp4",
+    "song": "Mansionair - Violet City"
   },
   {
     "id": "034",
     "title": "月亮的脸偷偷在改变，皎洁月光永恒留心间",
     "date": "2024-03-13",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%AD%9F%E5%BA%AD%E8%8B%87%20-%20%E4%BD%A0%E7%9C%8B%E4%BD%A0%E7%9C%8B%E6%9C%88%E4%BA%AE%E7%9A%84%E8%84%B8_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%AD%9F%E5%BA%AD%E8%8B%87%20-%20%E4%BD%A0%E7%9C%8B%E4%BD%A0%E7%9C%8B%E6%9C%88%E4%BA%AE%E7%9A%84%E8%84%B8_720p.mp4",
+    "song": "孟庭苇 - 你看你看月亮的脸"
   },
   {
     "id": "033",
     "title": "舞步翩跹过，寒冰何以歌",
     "date": "2024-03-06",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Aki%E9%98%BF%E6%9D%B0%20-%20%E4%BD%95%E4%BB%A5%E6%AD%8C_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Aki%E9%98%BF%E6%9D%B0%20-%20%E4%BD%95%E4%BB%A5%E6%AD%8C_720p.mp4",
+    "song": "Aki阿杰 - 何以歌"
   },
- {
+  {
     "id": "032",
     "title": "风儿不再挽留，却道海棠依旧",
     "date": "2024-02-29",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Nightwish%20-%20While%20Your%20Lips%20Are%20Still%20Red%20(Theme%20from%20the%20Movie%20_Lieksa!_)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Nightwish%20-%20While%20Your%20Lips%20Are%20Still%20Red%20(Theme%20from%20the%20Movie%20_Lieksa!_)_720p.mp4",
+    "song": "Nightwish - While Your Lips Are Still Red (Theme from the Movie Lieksa!)"
   },
   {
     "id": "031",
     "title": "忧郁的纯真天空，破碎的冰莹之梦",
     "date": "2024-02-17",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Avril%20Lavigne%20-%20Innocence_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Avril%20Lavigne%20-%20Innocence_720p.mp4",
+    "song": "Avril Lavigne - Innocence"
   },
   {
     "id": "030",
     "title": "追忆昔日旧时光，岁月难掩你光芒",
     "date": "2024-02-06",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lady%20Gaga%20-%20The%20Cure_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lady%20Gaga%20-%20The%20Cure_720p.mp4",
+    "song": "Lady Gaga - The Cure"
   },
   {
     "id": "029",
     "title": "漫长的季节，沉重的一页",
     "date": "2024-02-02",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Michael%20Jackson%20-%20Smooth%20Criminal_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Michael%20Jackson%20-%20Smooth%20Criminal_720p.mp4",
+    "song": "Michael Jackson - Smooth Criminal"
   },
   {
     "id": "028",
     "title": "寒冬三尺冰，孤光一点萤",
     "date": "2024-01-12",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Owl%20City%20-%20Fireflies-y_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Owl%20City%20-%20Fireflies-y_720p.mp4",
+    "song": "Owl City - Fireflies"
   },
   {
     "id": "027",
     "title": "长路漫漫，有爱相伴",
     "date": "2024-01-05",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Tom%20Petty%20-%20Love%20Is%20A%20Long%20Road_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Tom%20Petty%20-%20Love%20Is%20A%20Long%20Road_720p.mp4",
+    "song": "Tom Petty - Love Is A Long Road"
   },
   {
     "id": "026",
     "title": "管乐琴弦共缠绵，优雅芬芳沁心田",
     "date": "2024-01-01",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Berliner%20Philharmoniker%3B%20Herbert%20von%20Karajan%20-%20Nutcracker%20Suite%2C%20Op.71a_3.%20Valse%20des%20fleurs%20(Tempo%20di%20Valse)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Berliner%20Philharmoniker%3B%20Herbert%20von%20Karajan%20-%20Nutcracker%20Suite%2C%20Op.71a_3.%20Valse%20des%20fleurs%20(Tempo%20di%20Valse)_720p.mp4",
+    "song": "Berliner Philharmoniker; Herbert von Karajan - Nutcracker Suite, Op.71a: Valse des fleurs"
   },
   {
     "id": "025",
     "title": "璀璨亮晶晶，闪耀圣诞星",
     "date": "2023-12-24",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%91%A8%E6%9D%B0%E4%BC%A6%20-%20%E5%9C%A3%E8%AF%9E%E6%98%9F%E8%8D%89%E7%A8%BF_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%91%A8%E6%9D%B0%E4%BC%A6%20-%20%E5%9C%A3%E8%AF%9E%E6%98%9F%E8%8D%89%E7%A8%BF_720p.mp4",
+    "song": "周杰伦 - 圣诞星"
   },
   {
     "id": "024",
     "title": "天街小雨润如酥，一片冰心在玉壶",
     "date": "2023-12-18",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Second%20Hand%20Heart_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Second%20Hand%20Heart_720p.mp4",
+    "song": "Danny Gokey - Second Hand Heart"
   },
   {
     "id": "023",
     "title": "刀光舞影路迢迢，一笑江湖任逍遥",
     "date": "2023-12-11",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E4%B8%80%E7%AC%91%E6%B1%9F%E6%B9%96_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E4%B8%80%E7%AC%91%E6%B1%9F%E6%B9%96_720p.mp4",
+    "song": "一笑江湖"
   },
   {
     "id": "022",
     "title": "蝴蝶飞过天际，深情不知所起",
     "date": "2023-12-05",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Dan%20Croll%20-%20From%20Nowhere%C2%A0(Baardsen%20Remix)_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Dan%20Croll%20-%20From%20Nowhere%C2%A0(Baardsen%20Remix)_720p.mp4",
+    "song": "Dan Croll - From Nowhere (Baardsen Remix)"
   },
   {
     "id": "021",
     "title": "娇艳欲滴石榴花，灿烂热烈漫天涯",
     "date": "2023-11-28",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Camila%20Cabello%20-%20This%20Love_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Camila%20Cabello%20-%20This%20Love_720p.mp4",
+    "song": "Camila Cabello - This Love"
   },
   {
     "id": "020",
     "title": "纵有再多艰难与曲折，也要在冰上绽放高歌",
     "date": "2023-11-14",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Pentatonix%20-%20La%20La%20Latch_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Pentatonix%20-%20La%20La%20Latch_720p.mp4",
+    "song": "Pentatonix - La La Latch"
   },
   {
     "id": "019",
     "title": "千娇百媚莫称奇，淡妆浓抹总相宜",
     "date": "2023-10-28",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/M.I.A.%20-%20Bad%20Girls_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/M.I.A.%20-%20Bad%20Girls_720p.mp4",
+    "song": "M.I.A. - Bad Girls"
   },
   {
     "id": "018",
     "title": "娉婷蝴蝶灵气飘，小小翅膀掀风暴",
     "date": "2023-10-21",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Little-Big-Town-Tornado_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Little-Big-Town-Tornado_720p.mp4",
+    "song": "Little Big Town - Tornado"
   },
   {
     "id": "017",
     "title": "幽兰生空谷，温婉冰上舞",
     "date": "2023-10-13",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/With%20an%20orchid-_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/With%20an%20orchid-_720p.mp4",
+    "song": "Yanni - With An Orchid"
   },
   {
     "id": "016",
     "title": "狂野魅影，冰上精灵",
     "date": "2023-09-19",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Light%20It%20Up_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Light%20It%20Up_720p.mp4",
+    "song": "Major Lazer,Nyla,Fuse ODG - Light It Up (Remix)"
   },
   {
     "id": "015",
     "title": "天降凡尘紫微星，愿宝好运永随行",
     "date": "2023-08-26",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lucky%20Star_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lucky%20Star_720p.mp4",
+    "song": "Madonna - Lucky Star"
   },
-   {
+  {
     "id": "014",
     "title": "海燕逐浪展翅飞，天地辽阔闪光辉",
     "date": "2023-08-18",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Vicetone-South-Beach_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Vicetone-South-Beach_720p.mp4",
+    "song": "Vicetone - South Beach"
   },
   {
     "id": "013",
     "title": "冰霜难掩淡雅白，凛冽寒原暗香来",
     "date": "2023-08-12",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Kenny%20G%20-%20Jasmine%20Flower_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Kenny%20G%20-%20Jasmine%20Flower_720p.mp4",
+    "song": "Kenny G - Jasmine Flower"
   },
   {
     "id": "012",
     "title": "青葱岁月卡米拉，婀娜翩跹耀芳华",
     "date": "2023-07-27",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Christina-Aguilera-Reflection_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Christina-Aguilera-Reflection_720p.mp4",
+    "song": "Christina Aguilera - Reflection"
   },
   {
     "id": "011",
     "title": "甜美灵动魅力多，叫声亲爱的卡子哥",
     "date": "2023-07-21",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Dear%20Boy%20(Nekzlo%20Remix)%20-%20Nekzlo%2CAvicii_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Dear%20Boy%20(Nekzlo%20Remix)%20-%20Nekzlo%2CAvicii_720p.mp4",
+    "song": "Dear Boy (Nekzlo Remix) - Nekzlo,Avicii"
   },
   {
     "id": "010",
     "title": "花儿与少年，青春正明艳",
     "date": "2023-07-06",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%8A%B1%E5%84%BF%E4%B8%8E%E5%B0%91%E5%B9%B4_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%8A%B1%E5%84%BF%E4%B8%8E%E5%B0%91%E5%B9%B4_720p.mp4",
+    "song": "花儿与少年"
   },
   {
     "id": "009",
     "title": "那个向冰仙子许愿的小姑娘，如今已经走了这么远的路",
     "date": "2023-06-26",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Far%20Away%20from%20Home_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Far%20Away%20from%20Home_720p.mp4",
+    "song": "Groove Coverage - Far Away from Home"
   },
   {
     "id": "008",
     "title": "寒地冰上维纳斯，轻盈跳转秀英姿",
     "date": "2023-06-10",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Venus%20-%20Shocking%20Blue_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Venus%20-%20Shocking%20Blue_720p.mp4",
+    "song": "Shocking Blue - Venus"
   },
   {
     "id": "007",
     "title": "少女心绪拂过冰面，掠不起半点涟漪",
     "date": "2023-06-03",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%BE%90%E6%A2%A6%E5%9C%86%20China-Y-_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%BE%90%E6%A2%A6%E5%9C%86%20China-Y-_720p.mp4",
+    "song": "徐梦圆 - China-Y"
   },
   {
     "id": "006",
     "title": "即使被折断翅膀，她依然为自己绘制了一片天堂",
     "date": "2023-05-28",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Paradise_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Paradise_720p.mp4",
+    "song": "Coldplay - Paradise"
   },
-   {
+  {
     "id": "005",
     "title": "[换曲]刀剑如梦",
     "date": "2023-05-23",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%91%A8%E5%8D%8E%E5%81%A5-%E5%88%80%E5%89%91%E5%A6%82%E6%A2%A6_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%91%A8%E5%8D%8E%E5%81%A5-%E5%88%80%E5%89%91%E5%A6%82%E6%A2%A6_720p.mp4",
+    "song": "周华健 - 刀剑如梦"
   },
-    {
+  {
     "id": "004",
     "title": "[换曲]水中花",
     "date": "2023-05-20",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%B0%AD%E5%92%8F%E9%BA%9F-%E6%B0%B4%E4%B8%AD%E8%8A%B1_%E5%9B%BD__720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%B0%AD%E5%92%8F%E9%BA%9F-%E6%B0%B4%E4%B8%AD%E8%8A%B1_%E5%9B%BD__720p.mp4",
+    "song": "谭咏麟 - 水中花（国语）"
   },
-    {
+  {
     "id": "003",
     "title": "卡米拉 & 卡林卡",
     "date": "2023-05-06",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Geoff%20Knorr%20-%20Russia%20(The%20Medieval%20Era)_2_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Geoff%20Knorr%20-%20Russia%20(The%20Medieval%20Era)_2_720p.mp4",
+    "song": "Geoff Knorr - Russia (The Medieval Era)"
   },
-   {
+  {
     "id": "002",
     "title": "雾里",
     "date": "2023-04-22",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%A7%9A%E5%85%AD%E4%B8%80%20-%20%E9%9B%BE%E9%87%8C_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%A7%9A%E5%85%AD%E4%B8%80%20-%20%E9%9B%BE%E9%87%8C_720p.mp4",
+    "song": "姚六一 - 雾里"
   },
-    {
+  {
     "id": "001",
     "title": "月下蝶，冰上最美的紫蝴蝶",
     "date": "2023-04-19",
-    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%9C%88%E4%B8%8B%E8%9D%B6_720p.mp4"
+    "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%9C%88%E4%B8%8B%E8%9D%B6_720p.mp4",
+    "song": "橙光音乐 - 月下蝶"
   }
 ]

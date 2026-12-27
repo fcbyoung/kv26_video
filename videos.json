@@ -94,7 +94,8 @@
     "title": "青春岁月歌不休，一片初心到永久",
     "date": "2025-12-31",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/M%C3%AAl%C3%A9e%20-%20Built%20to%20Last_720p.mp4",
-    "song": "Mêlée - Built to Last"
+    "song": "Mêlée - Built to Last",
+    "poster": "./thumbs/131.webp"
   },
   {
     "id": "130",
@@ -391,7 +392,8 @@
     "title": "蓝非绝色何须染，心事如秋月自寒",
     "date": "2025-03-05",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Keith%20Urban%20-%20Blue%20Ain't%20Your%20Color_720p.mp4",
-    "song": "Keith Urban - Blue Ain't Your Color"
+    "song": "Keith Urban - Blue Ain't Your Color",
+    "poster": "./thumbs/090.webp"
   },
   {
     "id": "089",
@@ -617,7 +619,8 @@
     "title": "破碎的水晶迎向阳光，折射的虹彩绚丽明亮",
     "date": "2024-09-04",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Linkin%20Park%20-%20Iridescent_720p.mp4",
-    "song": "Linkin Park - Iridescent"
+    "song": "Linkin Park - Iridescent",
+    "poster": "./thumbs/058.webp"
   },
   {
     "id": "057",
@@ -815,7 +818,8 @@
     "title": "追忆昔日旧时光，岁月难掩你光芒",
     "date": "2024-02-06",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lady%20Gaga%20-%20The%20Cure_720p.mp4",
-    "song": "Lady Gaga - The Cure"
+    "song": "Lady Gaga - The Cure",
+    "poster": "./thumbs/030.webp"
   },
   {
     "id": "029",
@@ -830,14 +834,16 @@
     "title": "寒冬三尺冰，孤光一点萤",
     "date": "2024-01-12",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Owl%20City%20-%20Fireflies-y_720p.mp4",
-    "song": "Owl City - Fireflies"
+    "song": "Owl City - Fireflies",
+    "poster": "./thumbs/028.webp"
   },
   {
     "id": "027",
     "title": "长路漫漫，有爱相伴",
     "date": "2024-01-05",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Tom%20Petty%20-%20Love%20Is%20A%20Long%20Road_720p.mp4",
-    "song": "Tom Petty - Love Is A Long Road"
+    "song": "Tom Petty - Love Is A Long Road",
+    "poster": "./thumbs/027.webp"
   },
   {
     "id": "026",
@@ -858,14 +864,16 @@
     "title": "天街小雨润如酥，一片冰心在玉壶",
     "date": "2023-12-18",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Second%20Hand%20Heart_720p.mp4",
-    "song": "Danny Gokey - Second Hand Heart"
+    "song": "Danny Gokey - Second Hand Heart",
+    "poster": "./thumbs/024.webp"
   },
   {
     "id": "023",
     "title": "刀光舞影路迢迢，一笑江湖任逍遥",
     "date": "2023-12-11",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E4%B8%80%E7%AC%91%E6%B1%9F%E6%B9%96_720p.mp4",
-    "song": "一笑江湖"
+    "song": "一笑江湖",
+    "poster": "./thumbs/023.webp"
   },
   {
     "id": "022",
@@ -923,7 +931,8 @@
     "title": "天降凡尘紫微星，愿宝好运永随行",
     "date": "2023-08-26",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lucky%20Star_720p.mp4",
-    "song": "Madonna - Lucky Star"
+    "song": "Madonna - Lucky Star",
+    "poster": "./thumbs/015.webp"
   },
   {
     "id": "014",
@@ -952,7 +961,8 @@
     "title": "甜美灵动魅力多，叫声亲爱的卡子哥",
     "date": "2023-07-21",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Dear%20Boy%20(Nekzlo%20Remix)%20-%20Nekzlo%2CAvicii_720p.mp4",
-    "song": "Dear Boy (Nekzlo Remix) - Nekzlo,Avicii"
+    "song": "Dear Boy (Nekzlo Remix) - Nekzlo,Avicii",
+    "poster": "./thumbs/011.webp"
   },
   {
     "id": "010",
@@ -1015,7 +1025,8 @@
     "title": "雾里",
     "date": "2023-04-22",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%A7%9A%E5%85%AD%E4%B8%80%20-%20%E9%9B%BE%E9%87%8C_720p.mp4",
-    "song": "姚六一 - 雾里"
+    "song": "姚六一 - 雾里",
+    "poster": "./thumbs/002.webp"
   },
   {
     "id": "001",

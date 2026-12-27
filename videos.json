@@ -52,42 +52,48 @@
     "title": "炽日青春光影繁，回看征途路漫漫",
     "date": "2026-02-07",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lorde%20-%20Tennis%20Court_720p.mp4",
-    "song": "Lorde - Tennis Court"
+    "song": "Lorde - Tennis Court",
+    "poster": "./thumbs/137.webp"
   },
   {
     "id": "136",
     "title": "世事一场大梦，几度秋凉相逢",
     "date": "2026-02-04",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/The%20Chain%20Gang%20of%201974%20-%20Sleepwalking_720p.mp4",
-    "song": "The Chain Gang of 1974 - Sleepwalking"
+    "song": "The Chain Gang of 1974 - Sleepwalking",
+    "poster": "./thumbs/136.webp"
   },
   {
     "id": "135",
     "title": "寒夜微光，冬日芬芳",
     "date": "2026-01-28",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/ODESZA%20-%20La%20Ciudad_720p.mp4",
-    "song": "ODESZA - La Ciudad"
+    "song": "ODESZA - La Ciudad",
+    "poster": "./thumbs/135.webp"
   },
   {
     "id": "134",
     "title": "花季负尘霜，征途历沧桑",
     "date": "2026-01-21",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Mariah%20Carey%20-%20Close%20My%20Eyes_720p.mp4",
-    "song": "Mariah Carey - Close My Eyes"
+    "song": "Mariah Carey - Close My Eyes",
+    "poster": "./thumbs/134.webp"
   },
   {
     "id": "133",
     "title": "梦远爱无疆，相思念更长",
     "date": "2026-01-14",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E7%89%B9%E5%88%AB%E7%9A%84%E6%83%B3%E5%BF%B5_720p.mp4",
-    "song": "赵传 - 特别的想念"
+    "song": "赵传 - 特别的想念",
+    "poster": "./thumbs/133.webp"
   },
   {
     "id": "132",
     "title": "思潮涌雾朦胧，静海孤帆见晴空",
     "date": "2026-01-07",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Oh%20Wonder%20-%20Ultralife_720p.mp4",
-    "song": "Oh Wonder - Ultralife"
+    "song": "Oh Wonder - Ultralife",
+    "poster": "./thumbs/132.webp"
   },
   {
     "id": "131",
@@ -102,7 +108,8 @@
     "title": "历尽风霜千帆渡，岁月流转终不负",
     "date": "2025-12-25",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%88%98%E5%BE%B7%E5%8D%8E%20-%20%E4%BB%8A%E5%A4%A9_720p.mp4",
-    "song": "刘德华 - 今天"
+    "song": "刘德华 - 今天",
+    "poster": "./thumbs/130.webp"
   },
   {
     "id": "129",
@@ -117,7 +124,8 @@
     "title": "烟波江上暮云飞，静立苍茫候君归",
     "date": "2025-12-10",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Richard%20Marx%20-%20Right%20Here%20Waiting_720p.mp4",
-    "song": "Richard Marx - Right Here Waiting"
+    "song": "Richard Marx - Right Here Waiting",
+    "poster": "./thumbs/128.webp"
   },
   {
     "id": "127",
@@ -145,7 +153,8 @@
     "title": "玉骨冰肌散暗香，月光清辉自芬芳",
     "date": "2025-11-12",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%BC%A0%E9%9F%B6%E6%B6%B5%20-%20%E6%A2%A6%E9%87%8C%E8%8A%B1_720p.mp4",
-    "song": "张韶涵 - 梦里花"
+    "song": "张韶涵 - 梦里花",
+    "poster": "./thumbs/124.webp"
   },
   {
     "id": "123",

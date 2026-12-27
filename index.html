@@ -110,6 +110,7 @@
             width: 100%;
             height: auto;
             aspect-ratio: 16 / 9;
+            object-fit: cover;
             background: #000;
             display: block;
         }
@@ -186,6 +187,7 @@
         .detail-card > video {
             width: 100%;
             aspect-ratio: 16 / 9;
+            object-fit: cover;
             background: #000;
             display: block;
         }
@@ -280,6 +282,7 @@
             video.controls = true;
             video.playsInline = true;
             video.preload = 'none';
+            if (v.poster) video.poster = v.poster;
             if (lazy) {
                 video.dataset.src = v.video_url;
             } else {

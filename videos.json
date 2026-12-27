@@ -32,7 +32,8 @@
     "title": "似芬芳的花朵，似天边的云朵",
     "date": "2026-03-01",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%B5%B5%E9%9B%B7%20-%20%E6%9C%B5_720p.mp4",
-    "song": "赵雷 - 朵"
+    "song": "赵雷 - 朵",
+    "poster": "./thumbs/139.webp"
   },
   {
     "id": "138",
@@ -102,7 +103,8 @@
     "title": "长话短说，岁月如歌",
     "date": "2025-12-17",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Taylor%20Swift%20-%20long%20story%20short_720p.mp4",
-    "song": "Taylor Swift - long story short"
+    "song": "Taylor Swift - long story short",
+    "poster": "./thumbs/129.webp"
   },
   {
     "id": "128",
@@ -186,21 +188,24 @@
     "title": "时光碾碎旧时伤，终将风雨酿晴光",
     "date": "2025-09-24",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Shawn%20Mendes%20-%20Stitches_720p.mp4",
-    "song": "Shawn Mendes - Stitches"
+    "song": "Shawn Mendes - Stitches",
+    "poster": "./thumbs/117.webp"
   },
   {
     "id": "116",
     "title": "冰莹如梦，至爱无声",
     "date": "2025-09-17",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Justin%20Timberlake%2CChris%20Stapleton%20-%20Say%20Something_720p.mp4",
-    "song": "Justin Timberlake,Chris Stapleton - Say Something"
+    "song": "Justin Timberlake,Chris Stapleton - Say Something",
+    "poster": "./thumbs/116.webp"
   },
   {
     "id": "115",
     "title": "逐光忘忧舞，绽放在夜幕",
     "date": "2025-09-10",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Lady%20Antebellum%20-%20Bartender_720p.mp4",
-    "song": "Lady Antebellum - Bartender"
+    "song": "Lady Antebellum - Bartender",
+    "poster": "./thumbs/115.webp"
   },
   {
     "id": "114",
@@ -214,7 +219,8 @@
     "title": "摘下满天星，追梦万里行",
     "date": "2025-08-27",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%83%91%E5%B0%91%E7%A7%8B%20-%20%E6%91%98%E4%B8%8B%E6%BB%A1%E5%A4%A9%E6%98%9F_720p.mp4",
-    "song": "郑少秋 - 摘下满天星"
+    "song": "郑少秋 - 摘下满天星",
+    "poster": "./thumbs/113.webp"
   },
   {
     "id": "112",
@@ -228,21 +234,24 @@
     "title": "心似羽毛轻旋舞，情如潮汐迟未赴",
     "date": "2025-08-13",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Delayed%20Devotion_720p.mp4",
-    "song": "Duffy - Delayed Devotion"
+    "song": "Duffy - Delayed Devotion",
+    "poster": "./thumbs/111.webp"
   },
   {
     "id": "110",
     "title": "岁月镀上温柔光，芬芳溜进小轩窗",
     "date": "2025-08-06",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Coldplay%2CBeyonc%C3%A9%20-%20Hymn%20For%20The%20Weekend_720p.mp4",
-    "song": "Coldplay,Beyoncé - Hymn For The Weekend"
+    "song": "Coldplay,Beyoncé - Hymn For The Weekend",
+    "poster": "./thumbs/110.webp"
   },
   {
     "id": "109",
     "title": "漫步晴光沐暖阳，微风拂面草木芳",
     "date": "2025-07-30",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Travis%20-%20Walking%20In%20The%20Sun_720p.mp4",
-    "song": "Travis - Walking In The Sun"
+    "song": "Travis - Walking In The Sun",
+    "poster": "./thumbs/109.webp"
   },
   {
     "id": "108",

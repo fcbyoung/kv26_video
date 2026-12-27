@@ -132,7 +132,8 @@
     "title": "灯影摇晃夜语深，小巷青石印旧痕",
     "date": "2025-12-03",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Zeraphym%20%E5%85%AD%E7%BF%BC%E4%BD%BF%E5%BE%92%20-%20Memories%20Of%20You_720p.mp4",
-    "song": "Zeraphym 六翼使徒 - Memories Of You"
+    "song": "Zeraphym 六翼使徒 - Memories Of You",
+    "poster": "./thumbs/127.webp"
   },
   {
     "id": "126",
@@ -175,7 +176,8 @@
     "title": "纵隔远山心未忘，历经千险梦亦香",
     "date": "2025-10-22",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/TheFatRat%20Laura%20Brehm%20-%20Monody_720p.mp4",
-    "song": "TheFatRat Laura Brehm - Monody"
+    "song": "TheFatRat Laura Brehm - Monody",
+    "poster": "./thumbs/121.webp"
   },
   {
     "id": "120",
@@ -347,7 +349,8 @@
     "title": "清风过山岗，不见梨花香",
     "date": "2025-05-31",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Kygo%20Ed%20Sheeran%20-%20I%20See%20Fire%20(Kygo%20Remix)_720p.mp4",
-    "song": "Kygo Ed Sheeran - I See Fire (Kygo Remix)"
+    "song": "Kygo Ed Sheeran - I See Fire (Kygo Remix)",
+    "poster": "./thumbs/098.webp"
   },
   {
     "id": "097",
@@ -377,7 +380,8 @@
     "title": "踏风逐日步入飞，青山过尽是朝晖",
     "date": "2025-04-02",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Running_720p.mp4",
-    "song": "David Archuleta - Running"
+    "song": "David Archuleta - Running",
+    "poster": "./thumbs/094.webp"
   },
   {
     "id": "093",
@@ -398,7 +402,8 @@
     "title": "梦中羽翼舞翩跹，灵雀翔空跨紫烟",
     "date": "2025-03-12",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Richard%20Clayderman%20-%20%E6%A2%A6%E4%B8%AD%E7%9A%84%E9%B8%9F_720p.mp4",
-    "song": "Richard Clayderman - 梦中的鸟"
+    "song": "Richard Clayderman - 梦中的鸟",
+    "poster": "./thumbs/091.webp"
   },
   {
     "id": "090",
@@ -673,28 +678,32 @@
     "title": "寒冰晶莹洁白，舞步多姿多彩",
     "date": "2024-07-31",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/B%20What%20U%20Wanna%20B_720p.mp4",
-    "song": "Darin - B What U Wanna B"
+    "song": "Darin - B What U Wanna B",
+    "poster": "./thumbs/053.webp"
   },
   {
     "id": "052",
     "title": "圣火光明映云天，生生不息传人间",
     "date": "2024-07-26",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Sydney%20Children's%20Choir%2CTina%20Arena%2CMelbourne%20Symphony%20Orchestra%20-%20The%20Flame_720p.mp4",
-    "song": "Sydney Children's Choir,Tina Arena,Melbourne Symphony Orchestra - The Flame"
+    "song": "Sydney Children's Choir,Tina Arena,Melbourne Symphony Orchestra - The Flame",
+    "poster": "./thumbs/052.webp"
   },
   {
     "id": "051",
     "title": "玉蝶翩翩凌碧霄，曼舞飞扬似仙谣",
     "date": "2024-07-17",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Madonna%20-%20Jump_720p.mp4",
-    "song": "Madonna - Jump"
+    "song": "Madonna - Jump",
+    "poster": "./thumbs/051.webp"
   },
   {
     "id": "050",
     "title": "原野的花儿盛开，心上的花儿漫来",
     "date": "2024-07-10",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%5B%E6%B0%91%E6%AD%8C%E4%B8%AD%E5%9B%BD%5D%E7%94%98%E8%82%83%E8%8A%B1%E5%84%BF%E6%94%B9%E7%BC%96%E3%80%8A%E5%BF%83%E4%B8%8A%E7%9A%84%E8%8A%B1%E5%84%BF%E6%BC%AB%E6%9D%A5%E3%80%8B_%E6%BC%94%E5%94%B1%EF%BC%9A%E5%B8%B8%E9%9B%85%E7%90%BC_720p.mp4",
-    "song": "心上的花儿漫来 - 常雅琼"
+    "song": "心上的花儿漫来 - 常雅琼",
+    "poster": "./thumbs/050.webp"
   },
   {
     "id": "049",
@@ -724,7 +733,8 @@
     "title": "小荷尖角映朝阳，雏凤清声展翅翔",
     "date": "2024-06-12",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/James%20Blunt%20-%20Annie_720p.mp4",
-    "song": "James Blunt - Annie"
+    "song": "James Blunt - Annie",
+    "poster": "./thumbs/046.webp"
   },
   {
     "id": "045",
@@ -762,7 +772,8 @@
     "title": "女儿红酒映金樽，一坛佳酿待芳春",
     "date": "2024-04-26",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%99%88%E5%B0%91%E5%8D%8E%20-%20%E4%B9%9D%E4%B9%9D%E5%A5%B3%E5%84%BF%E7%BA%A2_720p.mp4",
-    "song": "陈少华 - 九九女儿红"
+    "song": "陈少华 - 九九女儿红",
+    "poster": "./thumbs/041.webp"
   },
   {
     "id": "040",
@@ -777,14 +788,16 @@
     "title": "漫天的柳絮纷飞，美好的回忆相随",
     "date": "2024-04-10",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Daft%20Punk%20-%20Random%20Access%20Memories%20(Vanderway%20Edit)_720p.mp4",
-    "song": "Daft Punk - Random Access Memories (Vanderway Edit)"
+    "song": "Daft Punk - Random Access Memories (Vanderway Edit)",
+    "poster": "./thumbs/039.webp"
   },
   {
     "id": "038",
     "title": "四月上春山，莺歌正呢喃",
     "date": "2024-04-03",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E4%B8%8A%E6%98%A5%E5%B1%B1_720p.mp4",
-    "song": "张超 - 上春山"
+    "song": "张超 - 上春山",
+    "poster": "./thumbs/038.webp"
   },
   {
     "id": "037",

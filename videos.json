@@ -4,7 +4,8 @@
     "title": "青山见我应如常，影子无冠也无裳",
     "date": "2026-06-10",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E7%8E%8B%E8%8F%B2%20-%20%E4%B8%BB%E8%A7%92_720p.mp4",
-    "song": "王菲 - 主角"
+    "song": "王菲 - 主角",
+    "poster": "./thumbs/143.webp"
   },
   {
     "id": "142",
@@ -18,14 +19,16 @@
     "title": "不畏乌云遮望眼，踏破惊雷向云巅",
     "date": "2026-03-11",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/LSD%2CSia%2CDiplo%20-%20Thunderclouds_720p.mp4",
-    "song": "LSD,Sia,Diplo - Thunderclouds"
+    "song": "LSD,Sia,Diplo - Thunderclouds",
+    "poster": "./thumbs/141.webp"
   },
   {
     "id": "140",
     "title": "天生灵石傲云霄，七十二变逐浪涛",
     "date": "2026-03-08",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%88%B4%E8%8D%83%20-%20%E6%82%9F%E7%A9%BA_720p.mp4",
-    "song": "戴荃 - 悟空"
+    "song": "戴荃 - 悟空",
+    "poster": "./thumbs/140.webp"
   },
   {
     "id": "139",
@@ -40,7 +43,8 @@
     "title": "在荒芜中等待，静候春暖花开",
     "date": "2026-02-11",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Eagles%20-%20Waiting%20In%20The%20Weeds_720p.mp4",
-    "song": "Eagles - Waiting In The Weeds"
+    "song": "Eagles - Waiting In The Weeds",
+    "poster": "./thumbs/138.webp"
   },
   {
     "id": "137",

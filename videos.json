@@ -277,7 +277,8 @@
     "title": "待到云开月明时，自是水到渠成日",
     "date": "2025-06-25",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Nickelback-Someday_720p.mp4",
-    "song": "Nickelback - Someday"
+    "song": "Nickelback - Someday",
+    "poster": "./thumbs/106.webp"
   },
   {
     "id": "105",
@@ -354,7 +355,8 @@
     "title": "美在冰面，爱在心田",
     "date": "2025-04-09",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Blackmill%20-%20Love%20at%20Heart_720p.mp4",
-    "song": "Blackmill - Love at Heart"
+    "song": "Blackmill - Love at Heart",
+    "poster": "./thumbs/095.webp"
   },
   {
     "id": "094",
@@ -431,7 +433,8 @@
     "title": "独步江湖赏云霞，一曲长歌走天涯",
     "date": "2025-02-02",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%A4%A9%E5%A2%89%E5%9F%8E_720p.mp4",
-    "song": "小旭音乐 - 天墉城"
+    "song": "小旭音乐 - 天墉城",
+    "poster": "./thumbs/084.webp"
   },
   {
     "id": "083",
@@ -480,7 +483,8 @@
     "title": "曼舞轻盈永流芳，传世杰作美名扬",
     "date": "2025-01-22",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Madonna%20-%20Masterpiece_720p.mp4",
-    "song": "Madonna - Masterpiece"
+    "song": "Madonna - Masterpiece",
+    "poster": "./thumbs/077.webp"
   },
   {
     "id": "076",
@@ -711,7 +715,8 @@
     "title": "星夜欢歌起，璀璨不停息",
     "date": "2024-05-15",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/77%20Bombay%20Street%20-%20Karaoke%20Girl_720p.mp4",
-    "song": "77 Bombay Street - Karaoke Girl"
+    "song": "77 Bombay Street - Karaoke Girl",
+    "poster": "./thumbs/044.webp"
   },
   {
     "id": "043",
@@ -795,7 +800,8 @@
     "title": "风儿不再挽留，却道海棠依旧",
     "date": "2024-02-29",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Nightwish%20-%20While%20Your%20Lips%20Are%20Still%20Red%20(Theme%20from%20the%20Movie%20_Lieksa!_)_720p.mp4",
-    "song": "Nightwish - While Your Lips Are Still Red (Theme from the Movie Lieksa!)"
+    "song": "Nightwish - While Your Lips Are Still Red (Theme from the Movie Lieksa!)",
+    "poster": "./thumbs/032.webp"
   },
   {
     "id": "031",
@@ -816,7 +822,8 @@
     "title": "漫长的季节，沉重的一页",
     "date": "2024-02-02",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Michael%20Jackson%20-%20Smooth%20Criminal_720p.mp4",
-    "song": "Michael Jackson - Smooth Criminal"
+    "song": "Michael Jackson - Smooth Criminal",
+    "poster": "./thumbs/029.webp"
   },
   {
     "id": "028",
@@ -872,14 +879,16 @@
     "title": "娇艳欲滴石榴花，灿烂热烈漫天涯",
     "date": "2023-11-28",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Camila%20Cabello%20-%20This%20Love_720p.mp4",
-    "song": "Camila Cabello - This Love"
+    "song": "Camila Cabello - This Love",
+    "poster": "./thumbs/021.webp"
   },
   {
     "id": "020",
     "title": "纵有再多艰难与曲折，也要在冰上绽放高歌",
     "date": "2023-11-14",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Pentatonix%20-%20La%20La%20Latch_720p.mp4",
-    "song": "Pentatonix - La La Latch"
+    "song": "Pentatonix - La La Latch",
+    "poster": "./thumbs/020.webp"
   },
   {
     "id": "019",
@@ -921,7 +930,8 @@
     "title": "海燕逐浪展翅飞，天地辽阔闪光辉",
     "date": "2023-08-18",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Vicetone-South-Beach_720p.mp4",
-    "song": "Vicetone - South Beach"
+    "song": "Vicetone - South Beach",
+    "poster": "./thumbs/014.webp"
   },
   {
     "id": "013",

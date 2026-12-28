@@ -140,7 +140,8 @@
     "title": "碎梦一脉连，春声在清泉",
     "date": "2025-11-26",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Backstreet%20Boys%20-%20Shattered_720p.mp4",
-    "song": "Backstreet Boys - Shattered"
+    "song": "Backstreet Boys - Shattered",
+    "poster": "./thumbs/126.webp"
   },
   {
     "id": "125",
@@ -162,14 +163,16 @@
     "title": "万古寒霜凛冬埋，相逢春风化雪开",
     "date": "2025-11-05",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Born%20to%20Be%20Yours_720p.mp4",
-    "song": "Kygo,Imagine Dragons - Born to Be Yours"
+    "song": "Kygo,Imagine Dragons - Born to Be Yours",
+    "poster": "./thumbs/123.webp"
   },
   {
     "id": "122",
     "title": "沃土千里接苍茫，梦想破壳向霞光",
     "date": "2025-10-29",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E9%BD%90%E8%B1%AB%2C%20%E6%BD%98%E8%B6%8A%E4%BA%91%20-%20%E6%A2%A6%E7%94%B0_720p.mp4",
-    "song": "齐豫, 潘越云 - 梦田"
+    "song": "齐豫, 潘越云 - 梦田",
+    "poster": "./thumbs/122.webp"
   },
   {
     "id": "121",
@@ -191,7 +194,8 @@
     "title": "圆月高悬照人间，玉盘皎洁铸诗篇",
     "date": "2025-10-06",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E6%9D%A8%E5%9D%A4%20-%20%E6%9C%88%E5%84%BF%E5%9C%86_720p.mp4",
-    "song": "杨坤 - 月儿圆"
+    "song": "杨坤 - 月儿圆",
+    "poster": "./thumbs/119.webp"
   },
   {
     "id": "118",
@@ -365,7 +369,8 @@
     "title": "璀璨天河挂九霄，银波万点逐风摇",
     "date": "2025-04-16",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Ed%20Sheeran%20-%20Celestial_720p.mp4",
-    "song": "Ed Sheeran - Celestial"
+    "song": "Ed Sheeran - Celestial",
+    "poster": "./thumbs/096.webp"
   },
   {
     "id": "095",
@@ -432,7 +437,8 @@
     "title": "翩翩彩蝶舞花间，翅展云锦霞光点",
     "date": "2025-02-12",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%8A%B1%E8%9D%B4%E8%9D%B6_720p.mp4",
-    "song": "田丰 - 花蝴蝶"
+    "song": "田丰 - 花蝴蝶",
+    "poster": "./thumbs/087.webp"
   },
   {
     "id": "086",
@@ -612,7 +618,8 @@
     "title": "绰约含羞待，一笑百媚来",
     "date": "2024-09-30",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/The%20Centurians%20-%20Bullwinkle%2C%20Pt.%202%20(From%20Pulp%20Fiction)_720p.mp4",
-    "song": "The Centurians - Bullwinkle, Pt. 2 (From Pulp Fiction)"
+    "song": "The Centurians - Bullwinkle, Pt. 2 (From Pulp Fiction)",
+    "poster": "./thumbs/062.webp"
   },
   {
     "id": "061",
@@ -671,7 +678,8 @@
     "title": "星辰轨迹画苍穹，故事万千在其中",
     "date": "2024-08-08",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E5%91%A8%E5%8D%8E%E5%81%A5%20-%20%E6%88%91%E6%98%AF%E6%98%8E%E6%98%9F_720p.mp4",
-    "song": "周华健 - 我是明星"
+    "song": "周华健 - 我是明星",
+    "poster": "./thumbs/054.webp"
   },
   {
     "id": "053",
@@ -835,7 +843,8 @@
     "title": "舞步翩跹过，寒冰何以歌",
     "date": "2024-03-06",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/Aki%E9%98%BF%E6%9D%B0%20-%20%E4%BD%95%E4%BB%A5%E6%AD%8C_720p.mp4",
-    "song": "Aki阿杰 - 何以歌"
+    "song": "Aki阿杰 - 何以歌",
+    "poster": "./thumbs/033.webp"
   },
   {
     "id": "032",
@@ -1009,7 +1018,8 @@
     "title": "花儿与少年，青春正明艳",
     "date": "2023-07-06",
     "video_url": "https://pub-f1531718b81e49449d6c8c88849a1bb3.r2.dev/%E8%8A%B1%E5%84%BF%E4%B8%8E%E5%B0%91%E5%B9%B4_720p.mp4",
-    "song": "花儿与少年"
+    "song": "花儿与少年",
+    "poster": "./thumbs/010.webp"
   },
   {
     "id": "009",
